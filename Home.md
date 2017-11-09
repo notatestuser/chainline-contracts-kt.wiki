@@ -1,7 +1,8 @@
 # Table of Contents
 
 * Intro & Motivation
-* Features
+* MVP Features
+* User Journey
 * Concepts
   * Smart Wallet
   * Reserved Funds
@@ -13,7 +14,8 @@
   * [Source Documentation](https://git.io/vFWsN)
   * Storage
   * Lifecycle
-* Future Work
+* Roadmap
+  * Future Work
 
 ## Supporting Projects
 
