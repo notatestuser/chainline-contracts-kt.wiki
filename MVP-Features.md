@@ -1,3 +1,11 @@
 ## Overview
 
-We begin with low risk "A-B" single hop delivery system where both parties are complete strangers. Makes use of normal people and travellers for transport. This means lower delivery costs and less customs overhead. For domestic deliveries, a package may be delivered very quickly – even on the same day. Being a courier in the network could even become a full-time job! All transactions are traceable and verifiable but never publicly readable. The system keeps track of a user's reputation (+1 for each successful transaction).
+We begin with low risk "A-B" single hop delivery system where both parties are complete strangers. Makes use of normal people and travellers for transport. This means lower delivery costs and less customs overhead. For domestic deliveries, a package may be delivered very quickly – even on the same day. Being a courier in the network could even become a full-time job! All transactions are traceable and verifiable but never publicly readable.
+
+## Feature List
+
+* The system keeps track of a user's reputation (+1 for each successful transaction).
+* The system keeps basic "global statistics" that are tracked from when the contract is deployed:
+  * The number of demands opened
+  * The number of unique city pairs (routes) used in the system
+  * The amount of funds reserved (in GAS), accumulating through time as the system is used
