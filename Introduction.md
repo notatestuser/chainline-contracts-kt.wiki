@@ -8,7 +8,7 @@ Chain Line was named after of one of the greatest and most successful shipping c
 
 ## Motivation
 
-Chain Line was built for a next generation of smarter economy shipping companies (or just a cheaper low risk way for the average person to get a iPhone X or Mi Notebook Pro as easily as humanely possible).
+Chain Line was built for a next generation of smarter economy shipping companies (or just a cheaper low risk way for the average person to get a iPhone X or Mi Notebook Pro as quickly and easily as humanely possible).
 
 Using an innovative smart contract allows the system to automatically and safely transfer risk as value passes through the system to its destination. There is no third-party risk as no company or entity operating Chain Line. Source code on GitHub dictates exactly how the system operates. Chain Line should not rely on any external "oracle" systems for it to work unless absolutely necessary.
 
