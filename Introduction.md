@@ -6,7 +6,7 @@ It works by re-assigning an item's cost between peers as it travels through the 
 
 ## Motivation
 
-Buying an iPhone in a cheaper place or with certain features, or where it is unavailable, etc. Using a smart contract allows us to automatically and safely transfer risk to whoever carries the value as it travels through the system to its destination. Named in honour of one of the best sites on the internet of all time for those who travel, rome2rio.
+Buying an iPhone in a cheaper place or with certain features, or where it is unavailable, etc. Using a smart contract allows us to automatically and safely transfer risk to whoever carries the value as it travels through the system to its destination. Named in honour of one of the best shipping countries of all time, Maersk Line.
 
 ## Real-World Use Cases
 
