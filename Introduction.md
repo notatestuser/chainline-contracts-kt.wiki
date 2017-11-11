@@ -2,7 +2,7 @@ Get anything to anywhere, powered by the blockchain. Chain Line uses a network o
 
 Behind Chain Line is a bold vision: to introduce a modern peer-to-peer courier platform to address the needs of shipping companies and individuals alike, powered entirely by a smart contract.
 
-It works by re-assigning an item's cost between peers as it travels through the system. Several new ideas make this happen: a centralised "hub" contract controls "reserved funds" in verified Chain Line user wallets running custom verification scripts. Chain Line features a user reputation system and relies on no external "oracle" systems, operating entirely on the blockchain.
+It works by re-assigning an item's cost between peers as it travels through the system. Several new ideas make this happen: a centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts. Chain Line features a user reputation system and relies on no external "oracle" systems, operating entirely on the blockchain.
 
 Chain Line was named in honour of one of the best shipping countries of all time, Maersk Line.
 
