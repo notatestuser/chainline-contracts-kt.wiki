@@ -1,0 +1,3 @@
+## Overview
+
+We begin with low risk "A-B" single hop delivery system where both parties are complete strangers. Makes use of normal people and travellers for transport. This means lower delivery costs and less customs overhead. For domestic deliveries, a package may be delivered very quickly – even on the same day. Being a courier in the network could even become a full-time job! All transactions are traceable and verifiable but never publicly readable. The system keeps track of a user's reputation (+1 for each successful transaction).
