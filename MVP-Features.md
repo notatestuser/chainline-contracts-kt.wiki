@@ -9,3 +9,12 @@ The Chain Line MVP is a low risk "A-B" single hop delivery network where both pa
   * The number of demands opened
   * The number of unique city pairs (routes) used in the system
   * The amount of funds reserved, accumulating through time as the system is used
+* Reserved funds & smart wallet
+* Demand & travel creation
+* Automatic matching (based on attributes: item size/carry space, pickup/destination cities, user reputation score)
+* Exchange and fund transfer upon delivery
+
+## Limitations
+
+* One transaction per user wallet for the MVP
+* Single hop travel
