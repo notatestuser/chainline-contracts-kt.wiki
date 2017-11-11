@@ -8,4 +8,4 @@ The Chain Line MVP is a low risk "A-B" single hop delivery network where both pa
 * Basic "global statistics" that are tracked from when the contract is deployed:
   * The number of demands opened
   * The number of unique city pairs (routes) used in the system
-  * The amount of funds reserved (in GAS), accumulating through time as the system is used
+  * The amount of funds reserved, accumulating through time as the system is used
