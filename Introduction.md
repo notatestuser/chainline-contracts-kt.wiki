@@ -1,4 +1,4 @@
-Get anything to anywhere, powered by the blockchain. Chain Line uses a network of untrusted peers to get products and valuable items to their destinations with near-zero risk.
+Chain Line uses a network of untrusted peers to get products and valuable items to their destinations with near-zero risk.
 
 Behind Chain Line is a bold vision: to introduce a modern peer-to-peer courier platform to address the needs of shipping companies and individuals alike, powered entirely by a smart contract.
 
