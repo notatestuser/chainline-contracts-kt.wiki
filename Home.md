@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [[Intro & Motivation|intro-and-motivation]]
+* [[Introduction|introduction]]
 * [[MVP Features & Limitations|mvp-features]]
 * [[User Guide|user-guide]]
 * Concepts
