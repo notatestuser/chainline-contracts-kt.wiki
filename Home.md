@@ -22,7 +22,7 @@
   * [[Multi-Hop Journeys|multi-hop-journeys]]
   * [[On-Demand Matching|on-demand-matching]]
   * [[Dynamic Fees|dynamic-fees]]
-  * [[Oracle Service|oracle-service]]
+  * [[Oracle|oracle]]
 
 ## Supporting Projects
 
