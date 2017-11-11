@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Intro & Motivation|intro-and-motivation]]
-* [[MVP Features|mvp-features]]
+* [[MVP Features & Limitations|mvp-features]]
 * [[User Guide|user-guide]]
 * Concepts
   * [[Smart Wallet|smart-wallet]]
