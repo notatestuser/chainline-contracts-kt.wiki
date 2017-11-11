@@ -9,13 +9,19 @@
   * [[Demand|demand]]
   * [[Travel|travel]]
   * [[Exchange|exchange]]
-* Implementation
+* Implementation (MVP)
   * [[Contract API|contract-api]]
   * [Source Documentation](https://git.io/vFWsN)
   * [[Storage Spec|storage]]
   * [[Lifecycle|lifecycle]]
-* Roadmap
-  * [[Future Work|future-work]]
+* Implementation (Future)
+  * [[Flowchart|flowchart]]
+* [[Roadmap|roadmap]]
+  * [[NeoID Integration|neoid-integration]]
+  * [[Multi-Hop Journeys|multi-hop-journeys]]
+  * [[On-Demand Matching|on-demand-matching]]
+  * [[Dynamic Fees|dynamic-fees]]
+  * [[Oracle Service|oracle-service]]
 
 ## Supporting Projects
 
