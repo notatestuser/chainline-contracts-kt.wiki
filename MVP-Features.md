@@ -16,5 +16,6 @@ The Chain Line MVP is a low risk "A-B" single hop delivery network where both pa
 
 ## Limitations
 
-* One transaction per user wallet for the MVP
 * Single hop travel
+* One transaction per user wallet for the MVP
+* It can be quite expensive to invoke the contract!
