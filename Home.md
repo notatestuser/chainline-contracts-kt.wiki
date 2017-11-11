@@ -9,6 +9,7 @@
   * [[Demand|demand]]
   * [[Travel|travel]]
   * [[Exchange|exchange]]
+  * [[User Reputation|user-reputation]]
 * Implementation (MVP)
   * [[Contract API|contract-api]]
   * [Source Documentation](https://git.io/vFWsN)
