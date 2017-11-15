@@ -4,8 +4,6 @@ Behind Chain Line is a bold vision: to introduce a modern peer-to-peer courier p
 
 It works by re-assigning an item's cost between peers as it travels through the system. Several new ideas make this happen: a centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts. Chain Line features a user reputation system and relies on no external "oracle" systems, operating entirely on the blockchain.
 
-Chain Line was named after of one of the greatest and most successful shipping conglomerates of all time, Maersk Line.
-
 ## Motivation
 
 Chain Line was built for a next generation of smarter economy shipping companies (or just a cheaper low risk way for the average person to get a iPhone X or Mi Notebook Pro as quickly and easily as humanely possible).
