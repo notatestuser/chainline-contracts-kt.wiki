@@ -2,7 +2,7 @@
 
 * [[Introduction|introduction]]
 * [[MVP Features & Limitations|mvp-features]]
-* [[User Guide|user-guide]]
+* [User Guide](https://github.com/notatestuser/chainline-webapp/wiki/Web-App-User-Guide)
 * Concepts
   * [[Smart Wallet|smart-wallet]]
   * [[Reserved Funds|reserved-funds]]
