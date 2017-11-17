@@ -1,0 +1,18 @@
+The Smart Wallet is what allows a concept like this to work. This is because funds are not actually sent to the other party until the whole transaction is complete, but are instead "reserved" for them and are refundable if certain conditions are met. This opens up possibilities to do things with smart contracts that we otherwise would not be able to do.
+
+These wallets use custom verification scripts that ask the central "hub" contract for permission to make withdrawals out. If there are reserved funds held on the account and these exceed the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
+
+Unfortunately Chain Line wallet WIF keys cannot be used in Neon or other Neo wallets, but NEO transactions would work as normal, given that the client supports it.
+
+Chain Line users must use the Smart Wallet as the contract requires this capability to hold reserved funds.
+
+The main features of the wallet are as follows:
+
+* GAS transactions work like any other wallet. The mechanism of reserved funds is entirely hidden from the user - they don't have to know the details of how it works.
+
+* The Hub "validates" the user wallets as they interact ("invoke") the contract. It does this by creating the expected copy of the script, hashing it, and comparing that hash with the script hash of the caller.
+
+* The above combined with a "witness check" ensures that the user is using a wallet with a capability to reserve funds in it. This allows them to use the Chain Line Hub contract.
+
+* The script is created dynamically in the Chain Line client when a user creates a wallet.
+
