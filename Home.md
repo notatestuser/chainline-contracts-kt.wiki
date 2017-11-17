@@ -12,7 +12,7 @@
   * [[User Reputation|user-reputation]]
 * Implementation (MVP)
   * [[Contract API|contract-api]]
-  * [Source Documentation](https://git.io/vFWsN)
+  * [Contract Source Documentation](https://git.io/vFWsN)
   * [[Storage Spec|storage]]
   * [[Lifecycle|lifecycle]]
 * Implementation (Future)
