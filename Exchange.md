@@ -1,0 +1,1 @@
+An exchange is when a demand owner meets a traveller in order to exchange the item and complete the transaction. At this point, the funds reserved for the traveller are sent from the demand owner's wallet.
