@@ -16,7 +16,7 @@
   * [[Storage Spec|storage]]
   * [[Lifecycle|lifecycle]]
 * Implementation (Future)
-  * [[Flowchart|flowchart]]
+  * [[Flowchart (multi-hop)|flowchart]]
 * [[Roadmap|roadmap]]
   * [[NeoID Integration|neoid-integration]]
   * [[NeoFS Integration|neofs-integration]]
