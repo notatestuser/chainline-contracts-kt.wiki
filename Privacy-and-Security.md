@@ -15,4 +15,4 @@ The following main points can be made about the security considerations made in 
 
 * Length checks and validation on all data sent to the contract.
 
-* Witness checking and wallet validation
+* Witness checking and wallet script validation.
