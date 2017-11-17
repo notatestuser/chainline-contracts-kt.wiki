@@ -1,4 +1,4 @@
-A demand is an object in the contract that represents a user's request to transport an item from one place to another.
+A demand is an object that represents a user's request to transport an item from one place to another.
 
 Demands have the following attributes:
 
