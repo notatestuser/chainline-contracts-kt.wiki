@@ -1,10 +1,14 @@
 Chain Line uses a network of untrusted peers to get products and valuable items to their destinations with near-zero risk.
 
-Chain Line's goal is to introduce a modern peer-to-peer courier platform to address the needs of shipping companies and individuals alike, powered entirely by a smart contract on the blockchain.
+Its goal is to introduce a modern peer-to-peer courier platform to address the needs of shipping companies and individuals alike, powered entirely by a smart contract on the blockchain.
 
-Using an innovative smart contract allows the system to safely transfer risk as value passes through the system. There is no third-party risk as no company or entity operates Chain Line. Source code on GitHub dictates exactly how the system operates. Chain Line should not rely on any external "oracle" systems for it to work unless necessary.
+## The magic
 
-A centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts. Chain Line features a user reputation system and relies on no external "oracle" systems, operating entirely on the blockchain.
+The smart contract allows the system to transfer risk between peers as value passes through the system. A centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts.
+
+There is no third-party risk as no company or entity operates Chain Line. Source code on GitHub dictates exactly how the system operates and Chain Line does not rely on any external "oracle" systems for it to work.
+
+Chain Line features a user reputation system which allows users to specify a minimum limit of successfully completed Chain Line transactions required to make a match.
 
 ## Motivation & Inspiration
 
