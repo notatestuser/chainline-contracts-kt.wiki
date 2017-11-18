@@ -4,7 +4,7 @@ Behind Chain Line is a bold vision: to introduce a modern peer-to-peer courier p
 
 It works by re-assigning an item's cost between peers as it travels through the system. Several new ideas make this happen: a centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts. Chain Line features a user reputation system and relies on no external "oracle" systems, operating entirely on the blockchain.
 
-## Inspiration
+## Motivation/Inspiration
 
 [A picture is worth a thousand words...](https://d.pr/i/uAcW9w+) This image was posted on Ctrip's WeChat account around the time the iPhone X was announced.
 
