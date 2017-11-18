@@ -2,7 +2,7 @@ Chain Line uses a network of untrusted peers to get products and valuable items 
 
 Its goal is to introduce a modern peer-to-peer courier platform to address the needs of shipping companies and individuals alike, powered entirely by a smart contract on the blockchain.
 
-## The magic
+## The Magic
 
 The smart contract allows the system to transfer risk between peers as value passes through the system. A centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts.
 
