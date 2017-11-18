@@ -1,3 +1,5 @@
+Reserved Funds are a portion of a wallet's balance that cannot be spent for a certain period of time unless sent to their intended recipient.
+
 Reserved Funds have the following attributes:
 
 * An expiry time - this is when the funds will unlock themselves after a period of time elapses.
