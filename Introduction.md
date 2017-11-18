@@ -6,7 +6,7 @@ It works by re-assigning an item's cost between peers as it travels through the 
 
 ## Inspiration
 
-[A picture speaks a thousand words...](https://d.pr/i/uAcW9w+)
+[A picture is worth a thousand words...](https://d.pr/i/uAcW9w+)
 
 Chain Line was built for a next generation of smarter economy shipping companies, or just a cheaper low risk way for the average person to get something delivered to them from another place.
 
