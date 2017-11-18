@@ -19,4 +19,4 @@ The following main points can be made about the security considerations made in 
 
 * Witness checking and wallet script validation.
 
-* Node RPC communication over HTTPS.
+* Node RPC communication over HTTPS protects data in transit.
