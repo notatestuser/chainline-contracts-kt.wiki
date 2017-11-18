@@ -6,7 +6,7 @@ It works by re-assigning an item's cost between peers as it travels through the 
 
 ## Inspiration
 
-[A picture is worth a thousand words...](https://d.pr/i/uAcW9w+) This image was posted by Ctrip on their WeChat official account during the time the iPhone X was announced.
+[A picture is worth a thousand words...](https://d.pr/i/uAcW9w+) This image was posted on Ctrip's WeChat account around the time the iPhone X was announced.
 
 Chain Line was built for a next generation of smarter economy shipping companies, or just a cheaper low risk way for the average person to get something delivered to them from another place.
 
