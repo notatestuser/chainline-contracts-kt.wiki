@@ -4,11 +4,13 @@ Behind Chain Line is a bold vision: to introduce a modern peer-to-peer courier p
 
 It works by re-assigning an item's cost between peers as it travels through the system. Several new ideas make this happen: a centralised "hub" contract controls "reserved funds" in actively validated Chain Line user wallets running custom verification scripts. Chain Line features a user reputation system and relies on no external "oracle" systems, operating entirely on the blockchain.
 
-## Motivation
+## Inspiration
 
-Chain Line was built for a next generation of smarter economy shipping companies (or just a cheaper low risk way for the average person to get a iPhone X or Mi Notebook Pro as quickly and easily as humanely possible).
+[A picture speaks a thousand words...](https://d.pr/i/uAcW9w+)
 
-Using an innovative smart contract allows the system to automatically and safely transfer risk as value passes through the system to its destination. There is no third-party risk as no company or entity operating Chain Line. Source code on GitHub dictates exactly how the system operates. Chain Line should not rely on any external "oracle" systems for it to work unless absolutely necessary.
+Chain Line was built for a next generation of smarter economy shipping companies, or just a cheaper low risk way for the average person to get something delivered to them from another place.
+
+Using an innovative smart contract allows the system to safely transfer risk as value passes through the system. There is no third-party risk as no company or entity operates Chain Line. Source code on GitHub dictates exactly how the system operates. Chain Line should not rely on any external "oracle" systems for it to work unless necessary.
 
 ## Real-World Use Cases
 
