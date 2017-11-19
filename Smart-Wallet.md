@@ -4,7 +4,7 @@ These wallets use custom verification scripts that ask the central "hub" contrac
 
 Unfortunately Chain Line wallet WIF keys cannot be used in Neon or other Neo wallets, but NEO transactions would work as normal, given that the client supports it.
 
-Chain Line users must use the Smart Wallet as the contract requires this capability to hold reserved funds.
+Chain Line users must use the Smart Wallet as the main contract requires this capability to hold reserved funds.
 
 The main features of the wallet are as follows:
 
