@@ -4,6 +4,7 @@
 * [[MVP Features & Limitations|mvp-features]]
 * [[Privacy & Security Considerations|privacy-and-security]]
 * [User Guide](https://github.com/notatestuser/chainline-webapp/wiki/Web-App-User-Guide)
+* [[Shortcuts (Demo Links)|demo-links]]
 * Concepts
   * [[Smart Wallet|smart-wallet]]
   * [[Reserved Funds|reserved-funds]]
