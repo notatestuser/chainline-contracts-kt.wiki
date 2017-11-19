@@ -20,3 +20,7 @@ The following main points can be made about the security considerations made in 
 * Witness checking and wallet script validation.
 
 * Node RPC communication over HTTPS protects data in transit.
+
+### Future
+
+The web app is capable of calling a Neo node over RPC directly. The same could be said about the Neon/Neoscan APIs it uses to get balance information. However, since the app is served over https, the browser blocks requests to insecure APIs. So these requests are proxied through the Express server hosting the app.
