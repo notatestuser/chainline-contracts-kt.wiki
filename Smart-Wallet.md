@@ -10,7 +10,7 @@ The main features of the wallet are as follows:
 
 * GAS transactions work like any other wallet. The mechanism of reserved funds is entirely hidden from the user - they don't have to know the details of how it works.
 
-* The Hub "validates" the user wallets as they interact ("invoke") the contract. It does this by creating the expected copy of the script, hashing it, and comparing that hash with the script hash of the caller.
+* The Hub "validates" the user wallets as they interact ("invoke") the contract. It does this by building the expected copy of the script, hashing it, and comparing that hash with the script hash of the caller.
 
 * The above combined with a "witness check" ensures that the user is using a wallet with a capability to reserve funds in it. This allows them to use the Chain Line Hub contract.
 
