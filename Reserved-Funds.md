@@ -7,3 +7,5 @@ Reserved Funds have the following attributes:
 * Amount - the amount of GAS held.
 
 * Recipient - the designated recipient of the reserved funds. The funds can be only sent to this address prior to their expiry time.
+
+The [[Smart Wallet|smart-wallet]] invokes the Hub to check its reserved funds records when a withdrawal is attempted.
