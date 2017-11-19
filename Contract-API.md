@@ -1,6 +1,6 @@
 ## Operations
 
-Documentation of each operation's purpose and parameters are in progress.
+Documentation of each operation's purpose and parameters is in progress.
 
 * initialize
 * is_initialized
