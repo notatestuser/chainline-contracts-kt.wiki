@@ -23,4 +23,6 @@ The following main points can be made about the security considerations made in 
 
 ### Future
 
-The web app is capable of calling a Neo node over RPC directly. The same could be said about the Neon/Neoscan APIs it uses to get balance information. However, since the app is served over https, the browser blocks requests to insecure APIs. So these requests are proxied through the Express server hosting the app.
+The web app is capable of calling a Neo node over RPC directly. The same could be said about the Neon/Neoscan APIs it uses to get balance information. However, since the app is served over https, the browser blocks requests to insecure APIs that don't serve proper CORS headers. So these requests are proxied through the Express server hosting the app.
+
+In the future, given the proper CORS headers are being served over https, the app would not need to proxy these requests through its own server.
