@@ -2,9 +2,9 @@ The Smart Wallet is what allows this concept to work. This is because funds are 
 
 These wallets use custom verification scripts that interact with the central "hub" contract to gain permission to make withdrawals. If there are reserved funds held on the account and these exceed the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
 
-Unfortunately Chain Line wallet WIF keys cannot be used in Neon or other Neo wallets, but NEO transactions would work as normal, given that the client supports it.
+Unfortunately Chain Line wallet WIF keys cannot be used in Neon or other Neo wallets, but NEO (and other asset) transactions would work as normal, given that the client supports it.
 
-Chain Line users must use the Smart Wallet as the main contract requires this capability to hold reserved funds.
+Chain Line users must use the Smart Wallet as the main contract requires this capability to hold reserved funds in order to work.
 
 The main features of the wallet are as follows:
 
