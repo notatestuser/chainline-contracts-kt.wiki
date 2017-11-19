@@ -2,25 +2,25 @@
 
 Documentation of each operation's purpose and parameters is in progress.
 
-* initialize
-* is_initialized
-* stats_getDemandsCount
-* stats_getRouteUsageCount
-* stats_getReservedFundsCount
-* stats_getUserReputationScore
-* wallet_getGasBalance
-* wallet_getReservedGasBalance
-* wallet_requestTxOut
-* demand_isMatched
 * demand_getMatchKey
 * demand_getTravelMatch
 * demand_getTravelMatchedAtTime
-* travel_isMatched
-* travel_getMatchKey
+* demand_isMatched
+* demand_open
+* initialize
+* is_initialized
+* stats_getDemandsCount
+* stats_getReservedFundsCount
+* stats_getRouteUsageCount
+* stats_getUserReputationScore
+* storage_get
+* timestamp
 * travel_getDemandMatch
 * travel_getDemandMatchedAtTime
-* timestamp
-* storage_get
-* demand_open
+* travel_getMatchKey
+* travel_isMatched
 * travel_open
+* wallet_getGasBalance
+* wallet_getReservedGasBalance
+* wallet_requestTxOut
 * wallet_setFundsPaidToRecipientTxHash
