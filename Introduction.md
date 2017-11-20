@@ -20,3 +20,7 @@ Chain Line was built for a next generation of smarter economy shipping companies
 
 * Delivery companies with global shipment networks operating with franchises and third parties
 * As an open source project for the world!
+
+## Plans for the future
+
+Making Chain Line an attractive option for a wide audience is most certainly on the agenda. Projects like NeoID for attaching real user identity to transactions are expected to significantly improve its appeal. For more information on what is planned, check the [[roadmap|roadmap]].
