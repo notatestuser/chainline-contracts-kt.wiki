@@ -1,6 +1,6 @@
 ## Overview
 
-The Chain Line MVP is a low risk "A-B" single hop delivery network where both parties participating in a transaction are complete strangers. This makes use of regular people and travellers for transport, resulting in lower delivery costs and less customs overhead. For domestic deliveries, a package may be delivered very quickly – even on the same day. Being a courier in the network could even become a full-time job!
+The Chain Line MVP is a low risk "A-B" single hop delivery network where both parties participating in a transaction are complete strangers. This makes use of a mix of both regular people and professional couriers for transport, resulting in lower delivery costs and less customs overhead. For domestic deliveries, a package may be delivered very quickly – even on the same day. Being a courier in the network could even become a full-time job!
 
 All transactions are traceable and verifiable but key personal information (such as location data) are kept private and are always [hashed](https://en.wikipedia.org/wiki/Cryptographic_hash_function) when sent to the contract.
 
