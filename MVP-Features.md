@@ -6,15 +6,15 @@ All transactions are traceable and verifiable but key personal information (such
 
 ## Feature List
 
+* Reserved funds & smart wallet
+* Demand & travel record creation
+* Automatic matching (based on attributes: item size/carry space, pickup/destination cities, user reputation score)
+* Exchange and fund transfer upon delivery
 * User reputation scoring (+1 for each successful transaction).
 * Basic "global statistics" that are tracked from when the contract is deployed:
   * The number of demands opened
   * The number of unique city pairs (routes) used in the system
   * The amount of funds reserved, accumulating through time as the system is used
-* Reserved funds & smart wallet
-* Demand & travel creation
-* Automatic matching (based on attributes: item size/carry space, pickup/destination cities, user reputation score)
-* Exchange and fund transfer upon delivery
 
 ## Limitations
 
