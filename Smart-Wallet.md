@@ -2,7 +2,7 @@ The Smart Wallet is core to what allows this concept to work. This is because fu
 
 Permission to make any withdrawal of funds is either granted or denied by the central "hub" contract, which the verification script of the user's wallet "calls home" to upon each withdrawal request. If there are actively reserved funds held on the account and the withdrawal amount exceeds the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
 
-Chain Line users must use a Smart Wallet to perform invocations of its smart contract. This is because the Chain Line hub contract requires this capability for user wallets to hold reserved funds in order to work.
+Chain Line users must use an address that is associated with a Smart Wallet script in order to perform invocations of its smart contract. This is because the Chain Line hub contract requires this "reserved funds" capability in order to work.
 
 The main features of the wallet are as follows:
 
