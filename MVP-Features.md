@@ -7,7 +7,7 @@ All transactions are traceable and verifiable but key personal information (such
 ## Feature List
 
 * Reserved funds & smart wallet
-* Demand & travel record creation
+* Demand & travel creation
 * Automatic matching (based on attributes: item size/carry space, pickup/destination cities, user reputation score)
 * Exchange and fund transfer upon delivery
 * User reputation scoring (+1 for each successful transaction).
