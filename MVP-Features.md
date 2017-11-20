@@ -14,7 +14,7 @@ All transactions are traceable and verifiable but key personal information (such
 * Basic "global statistics" that are tracked from when the contract is deployed:
   * The number of demands opened
   * The number of unique city pairs (routes) used in the system
-  * The amount of funds reserved, accumulating through time as the system is used
+  * The amount of funds reserved, accumulating over time as the system is used
 
 ## Limitations
 
