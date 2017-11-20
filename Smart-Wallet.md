@@ -14,3 +14,5 @@ The main features of the wallet are as follows:
 
 * The script is created dynamically in the Chain Line client when a user creates a wallet.
 
+* NEO transactions are largely untested but are expected to work as normal without a capability to reserve part of the balance.
+
