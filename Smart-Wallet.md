@@ -16,3 +16,4 @@ The main features of the wallet are as follows:
 
 * NEO transactions are largely untested but are expected to work as normal without a capability to reserve part of the balance.
 
+[[Learn more about Reserved Funds|reserved-funds]]
