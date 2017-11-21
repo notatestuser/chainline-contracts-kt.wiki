@@ -2,4 +2,4 @@ Multi-hop journeys would allow a Demand to be matched with several hops to get a
 
 This verification could be done by comparing photographs of the item with the one received at each hop, etc.
 
-[[Conceptual multi-hop data flow diagram|flowchart]]
+[[Conceptual multi-hop lifecycle flowchart|flowchart]]
