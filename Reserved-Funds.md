@@ -12,4 +12,4 @@ The [[Smart Wallet|smart-wallet]] invokes the Hub to check its reserved funds re
 
 ## Security benefits
 
-As Reserved Funds are not held in any smart contract or controlled by any key other than the user's own private key, there is no threat of loss of funds due to attacks on the hub contract. This is very beneficial in light of recent losses of funds due to exploits on contracts such as the DAO, Parity multi-sig contracts, etc.
+Reserved Funds are not held in any smart contract or controlled by any key other than the user's own private key. This means that there is no threat of loss of funds due to attacks on the hub contract. This is very beneficial in light of recent losses of cryptocurrency due to exploits on contracts such as the DAO, Parity multi-sig contracts, etc.
