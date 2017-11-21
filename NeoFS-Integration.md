@@ -5,4 +5,6 @@ In an ideal world, this data would be stored entirely on the blockchain and not 
 ## Uses
 
 * Storing photographs of purchased items & receipts, both at the point where an "exchange" between couriers in a multi-hop journey occurs and when the item reaches its final destination.
+ * "Selfie" picture at the time of purchase/collection
+ * A photograph of the item on each hop exchange
 * Security for contact information which could be brought on-chain and attached to a match encrypted with the other party's public key, making it only readable by them and remove reliance on a third party service responsible for storing this data.
