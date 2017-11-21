@@ -9,3 +9,7 @@ Reserved Funds have the following attributes:
 * Recipient - the designated recipient of the reserved funds. The funds can be only sent to this address prior to their expiry time.
 
 The [[Smart Wallet|smart-wallet]] invokes the Hub to check its reserved funds records when a withdrawal is attempted.
+
+## Security benefits
+
+As Reserved Funds are not held in any smart contract or controlled by any key other than the user's own private key, there is no threat of loss of funds due to attacks on the hub contract. This is very beneficial in light of recent losses of funds due to exploits on contracts such as the DAO, Parity multi-sig contracts, etc.
