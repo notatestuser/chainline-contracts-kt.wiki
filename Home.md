@@ -25,7 +25,7 @@
   * [[Multi-Hop Journeys|multi-hop-journeys]]
   * [[On-Demand Matching|on-demand-matching]]
   * [[Dynamic Fees|dynamic-fees]]
-  * [[Customs Fees & Tax Payments|customs-fees-&-tax-payments]]
+  * [[Customs Fees and Tax Payments|customs-fees-and-tax-payments]]
 
 ## Supporting Projects
 
