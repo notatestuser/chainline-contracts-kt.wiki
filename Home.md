@@ -26,6 +26,7 @@
   * [[On-Demand Matching|on-demand-matching]]
   * [[Dynamic Fees|dynamic-fees]]
   * [[Customs Fees and Tax Payments|customs-fees-and-tax-payments]]
+  * [[Incentivization and Fee Optimization|incentivization-and-fee-optimization]]
 
 ## Supporting Projects
 
