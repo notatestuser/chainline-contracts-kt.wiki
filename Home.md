@@ -22,6 +22,7 @@
 * [[Roadmap|roadmap]]
   * [[NeoID Integration|neoid-integration]]
   * [[NeoFS Integration|neofs-integration]]
+  * [[NeoLink Integration|neolink-integration]]
   * [[Multi-Hop Journeys|multi-hop-journeys]]
   * [[On-Demand Matching|on-demand-matching]]
   * [[Dynamic Fees|dynamic-fees]]
