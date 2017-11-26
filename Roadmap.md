@@ -2,7 +2,7 @@
 
 Chain Line was envisioned to be a fully peer-to-peer courier network where a package could take several hops to reach a destination. Some of the key features are planned for the future are:
 
-* A full demand to courier matching system with bids placed in real time, much like an exchange.
+* A full [[demand to courier matching system|on-demand-matching]] with bids placed in real time, much like an exchange.
 * [[Integration with NeoID|NeoID-Integration]] for verified identity-linked accounts.
 * [[Integration with NeoFS|NeoFS-Integration]] for storage of photos and other data.
 
