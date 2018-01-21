@@ -36,3 +36,7 @@ The following projects work together with the contract to provide the full Chain
 * [Chain Line Web App](https://github.com/notatestuser/chainline-webapp)
 * [Chain Line JS](https://github.com/notatestuser/chainline-js)
 * [Chain Line Pastebin](https://github.com/notatestuser/chainline-pastebin)
+
+# Copyright
+
+All wiki contents and sub-pages copyright © Luke Plaster, 2017-2018. All rights reserved.
