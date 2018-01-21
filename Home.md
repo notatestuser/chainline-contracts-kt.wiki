@@ -29,7 +29,7 @@
   * [[Customs Fees and Tax Payments|customs-fees-and-tax-payments]]
   * [[Incentivization and Fee Optimization|incentivization-and-fee-optimization]]
 
-## Supporting Projects
+# Supporting Projects
 
 The following projects work together with the contract to provide the full Chain Line service. These projects were developed for the MVP and as a proof-of-concept and are MIT Licensed.
 
