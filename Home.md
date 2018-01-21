@@ -39,4 +39,4 @@ The following projects work together with the contract to provide the full Chain
 
 # Copyright
 
-All wiki contents and sub-pages copyright © Luke Plaster, 2017-2018. All rights reserved.
+All wiki content and sub-pages copyright © Luke Plaster, 2017-2018. All rights reserved.
