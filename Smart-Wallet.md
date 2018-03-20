@@ -1,4 +1,4 @@
-The Smart Wallet is core to what allows this concept to work. This is because funds are not actually sent between addresses until the entire Chain Line transaction is complete. They are instead marked as "reserved" and are refundable if certain conditions are met. This opens up possibilities to do things with smart contracts that we otherwise would not be able to do.
+The Smart Wallet is core to what allows this concept to work. This is because funds are not actually sent between addresses until the entire Chain Line transaction is complete - they are instead marked as "reserved" and are refundable if certain conditions are met. This opens up possibilities to do things with smart contracts that we otherwise would not be able to do.
 
 Permission to make any withdrawal of funds is either granted or denied by the central "hub" contract which each verification script calls upon processing a withdrawal from a user's wallet. If there are actively [[reserved funds|reserved-funds]] held on the account and the withdrawal amount exceeds the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
 
